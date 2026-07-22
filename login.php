@@ -1,7 +1,7 @@
 <?php
 session_start();
 $correct_username = "面接のご担当様";
-$correct_password = "1234";
+$correct_password = "oakar";
 
 $error = "";
 
@@ -14,7 +14,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 		$_SESSION["logged_in"] = true;
 		$_SESSION["username"] = $entered_username;
 
-		header("Location: dashboard.php");
+		header("Location: mywebsite.php");
 		exit;
 	} else {
 		$error = "Username (または) Password パスワードが間違っています";
